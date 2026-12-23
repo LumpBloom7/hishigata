@@ -5,18 +5,9 @@
             "name": "hishigata for osu! (Tests, Debug)",
             "type": "coreclr",
             "request": "launch",
-            "program": "dotnet",
-            "args": [
-                "${workspaceRoot}/osu.Game.Rulesets.Hishigata.Tests/bin/Debug/net10.0/osu.Game.Rulesets.Hishigata.Tests.dll"
-            ],
+            "program": "${workspaceRoot}/osu.Game.Rulesets.Hishigata.Tests/bin/Debug/net10.0/osu.Game.Rulesets.Hishigata.Tests.dll",
             "cwd": "${workspaceRoot}",
             "preLaunchTask": "Build tests",
-            "console": "internalConsole",
-            "justMyCode": false,
-            "symbolOptions": {
-                "searchMicrosoftSymbolServer": true,
-                "searchNuGetOrgSymbolServer": true
-            },
         },
     ]
 }

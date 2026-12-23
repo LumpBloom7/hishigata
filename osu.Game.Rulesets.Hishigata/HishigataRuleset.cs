@@ -91,7 +91,8 @@ namespace osu.Game.Rulesets.Hishigata
             if (variant == EDITOR_VARIANT)
                 return [];
 
-            return [
+            return
+            [
                 new KeyBinding(InputKey.Up, HishigataAction.Up),
                 new KeyBinding(InputKey.W, HishigataAction.Up),
                 new KeyBinding(InputKey.Right, HishigataAction.Right),
@@ -121,7 +122,7 @@ namespace osu.Game.Rulesets.Hishigata
                     Origin = Anchor.Centre,
                     Icon = FontAwesome.Solid.ChevronUp,
                     Size = new Vector2(25),
-                    Position = new Vector2(0,-2f)
+                    Position = new Vector2(0, -2f)
                 },
             }
         };
