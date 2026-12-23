@@ -116,14 +116,21 @@ namespace osu.Game.Rulesets.Hishigata
                     Origin = Anchor.Centre,
                     Icon = FontAwesome.Regular.Circle,
                 },
-                new SpriteIcon
+                new DrawSizePreservingFillContainer()
                 {
                     Anchor = Anchor.Centre,
                     Origin = Anchor.Centre,
-                    Icon = FontAwesome.Solid.ChevronUp,
-                    Size = new Vector2(25),
-                    Position = new Vector2(0, -2f)
-                },
+                    TargetDrawSize = new Vector2(40),
+                    Strategy = DrawSizePreservationStrategy.Average,
+                    Child = new SpriteIcon
+                    {
+                        Anchor = Anchor.Centre,
+                        Origin = Anchor.Centre,
+                        Icon = FontAwesome.Solid.ChevronUp,
+                        Size = new Vector2(25),
+                        Position = new Vector2(0, -2f)
+                    },
+                }
             }
         };
 
